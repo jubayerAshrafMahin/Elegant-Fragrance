@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "month": "January",
+    "profitIn2022": 125000,
+    "profitIn2023": 140000,
+    "profitIn2024": 155000
+  },
+  {
+    "id": 2,
+    "month": "February",
+    "profitIn2022": 110000,
+    "profitIn2023": 135000,
+    "profitIn2024": 160000
+  },
+  {
+    "id": 3,
+    "month": "March",
+    "profitIn2022": 135000,
+    "profitIn2023": 155000,
+    "profitIn2024": 180000
+  },
+  {
+    "id": 4,
+    "month": "April",
+    "profitIn2022": 120000,
+    "profitIn2023": 145000,
+    "profitIn2024": 170000
+  },
+  {
+    "id": 5,
+    "month": "May",
+    "profitIn2022": 140000,
+    "profitIn2023": 165000,
+    "profitIn2024": 190000
+  },
+  {
+    "id": 6,
+    "month": "June",
+    "profitIn2022": 150000,
+    "profitIn2023": 170000,
+    "profitIn2024": 205000
+  },
+  {
+    "id": 7,
+    "month": "July",
+    "profitIn2022": 130000,
+    "profitIn2023": 150000,
+    "profitIn2024": 185000
+  },
+  {
+    "id": 8,
+    "month": "August",
+    "profitIn2022": 145000,
+    "profitIn2023": 160000,
+    "profitIn2024": 195000
+  },
+  {
+    "id": 9,
+    "month": "September",
+    "profitIn2022": 160000,
+    "profitIn2023": 185000,
+    "profitIn2024": 210000
+  },
+  {
+    "id": 10,
+    "month": "October",
+    "profitIn2022": 175000,
+    "profitIn2023": 200000,
+    "profitIn2024": 225000
+  },
+  {
+    "id": 11,
+    "month": "November",
+    "profitIn2022": 190000,
+    "profitIn2023": 215000,
+    "profitIn2024": 240000
+  },
+  {
+    "id": 12,
+    "month": "December",
+    "profitIn2022": 210000,
+    "profitIn2023": 230000,
+    "profitIn2024": 260000
+  }
+]

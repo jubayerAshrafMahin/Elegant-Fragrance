@@ -1,0 +1,344 @@
+{
+  "perfumes": [
+    {
+      "id": 1,
+      "name": "Baccarat Rouge 540 Eau de Parfum",
+      "brand": "Maison Francis Kurkdjian",
+      "price": {
+        "amount": 325,
+        "currency": "USD"
+      },
+      "availability": "In Stock",
+      "image": "https://images.unsplash.com/photo-1458538977777-0549b2370168?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1174",
+      "attributes": {
+        "gender": "Unisex",
+        "concentration": "Eau de Parfum",
+        "main_accords": ["Amber", "Almond", "Woody", "Sweet"],
+        "volume_ml": 70
+      }
+    },
+    {
+      "id": 2,
+      "name": "Chanel No. 5 Eau de Parfum",
+      "brand": "Chanel",
+      "price": {
+        "amount": 160,
+        "currency": "USD"
+      },
+      "availability": "In Stock",
+      "image": "https://images.unsplash.com/photo-1676347929093-6614fb45bd90?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=880",
+      "attributes": {
+        "gender": "Female",
+        "concentration": "Eau de Parfum",
+        "main_accords": ["Aldehydic", "Floral", "Woody", "Powdery"],
+        "volume_ml": 50
+      }
+    },
+    {
+      "id": 3,
+      "name": "Dior Sauvage Eau de Toilette",
+      "brand": "Dior",
+      "price": {
+        "amount": 120,
+        "currency": "USD"
+      },
+      "availability": "Low Stock",
+      "image": "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=853",
+      "attributes": {
+        "gender": "Male",
+        "concentration": "Eau de Toilette",
+        "main_accords": ["Ambroxan", "Spicy", "Citrus", "Aromatic"],
+        "volume_ml": 100
+      }
+    },
+    {
+      "id": 4,
+      "name": "Jo Malone English Pear & Freesia Cologne",
+      "brand": "Jo Malone London",
+      "price": {
+        "amount": 145,
+        "currency": "USD"
+      },
+      "availability": "In Stock",
+      "image": "https://images.unsplash.com/photo-1523293182086-7651a899d37f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170",
+      "attributes": {
+        "gender": "Unisex",
+        "concentration": "Cologne",
+        "main_accords": ["Fruity", "Floral", "Sweet", "Patchouli"],
+        "volume_ml": 100
+      }
+    },
+    {
+      "id": 5,
+      "name": "Tom Ford Black Orchid Eau de Parfum",
+      "brand": "Tom Ford",
+      "price": {
+        "amount": 195,
+        "currency": "USD"
+      },
+      "availability": "In Stock",
+      "image": "https://images.unsplash.com/photo-1587017539504-67cfbddac569?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=735",
+      "attributes": {
+        "gender": "Unisex",
+        "concentration": "Eau de Parfum",
+        "main_accords": ["Truffle", "Dark Chocolate", "Spicy", "Earthy"],
+        "volume_ml": 50
+      }
+    },
+    {
+      "id": 6,
+      "name": "Creed Aventus Eau de Parfum",
+      "brand": "Creed",
+      "price": {
+        "amount": 435,
+        "currency": "USD"
+      },
+      "availability": "Limited Edition Available",
+      "image": "https://images.unsplash.com/photo-1654897025179-a4890859ad35?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=751",
+      "attributes": {
+        "gender": "Male",
+        "concentration": "Eau de Parfum",
+        "main_accords": ["Smoky", "Fruity", "Woody", "Musky"],
+        "volume_ml": 100
+      }
+    },
+    {
+      "id": 7,
+      "name": "Yves Saint Laurent Libre Eau de Parfum",
+      "brand": "Yves Saint Laurent (YSL)",
+      "price": {
+        "amount": 155,
+        "currency": "USD"
+      },
+      "availability": "In Stock",
+      "image": "https://images.unsplash.com/photo-1705338670422-01133208eab9?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=764",
+      "attributes": {
+        "gender": "Female",
+        "concentration": "Eau de Parfum",
+        "main_accords": ["Lavender", "Orange Blossom", "Musky", "Vanilla"],
+        "volume_ml": 90
+      }
+    },
+    {
+      "id": 8,
+      "name": "Maison Margiela Replica Jazz Club Eau de Toilette",
+      "brand": "Maison Margiela",
+      "price": {
+        "amount": 165,
+        "currency": "USD"
+      },
+      "availability": "Pre-order Only",
+      "image": "https://images.unsplash.com/photo-1592914567648-d818927b1c0b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDIxfHx8ZW58MHx8fHx8&auto=format&fit=crop&q=60&w=500",
+      "attributes": {
+        "gender": "Male",
+        "concentration": "Eau de Toilette",
+        "main_accords": ["Tobacco", "Rum", "Vanilla", "Leather"],
+        "volume_ml": 100
+      }
+    },
+    {
+      "id": 9,
+      "name": "Gucci Bloom Eau de Parfum",
+      "brand": "Gucci",
+      "price": {
+        "amount": 138,
+        "currency": "USD"
+      },
+      "availability": "In Stock",
+      "image": "https://images.unsplash.com/photo-1716871764533-39841e7180c9?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDExfHx8ZW58MHx8fHx8&auto=format&fit=crop&q=60&w=500",
+      "attributes": {
+        "gender": "Female",
+        "concentration": "Eau de Parfum",
+        "main_accords": ["White Floral", "Tuberose", "Green"],
+        "volume_ml": 50
+      }
+    },
+    {
+      "id": 10,
+      "name": "Acqua di Giò Profumo",
+      "brand": "Giorgio Armani",
+      "price": {
+        "amount": 140,
+        "currency": "USD"
+      },
+      "availability": "In Stock",
+      "image": "https://images.unsplash.com/photo-1690828877746-053e2fe9bb0a?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=686",
+      "attributes": {
+        "gender": "Male",
+        "concentration": "Eau de Parfum",
+        "main_accords": ["Marine", "Aromatic", "Incense", "Patchouli"],
+        "volume_ml": 75
+      }
+    },
+    {
+      "id": 11,
+      "name": "Good Girl Eau de Parfum",
+      "brand": "Carolina Herrera",
+      "price": {
+        "amount": 125,
+        "currency": "USD"
+      },
+      "availability": "In Stock",
+      "image": "https://images.unsplash.com/photo-1680484154974-d709b74e6046?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDEwfHx8ZW58MHx8fHx8&auto=format&fit=crop&q=60&w=500",
+      "attributes": {
+        "gender": "Female",
+        "concentration": "Eau de Parfum",
+        "main_accords": ["White Floral", "Sweet", "Cacao", "Tuberose"],
+        "volume_ml": 80
+      }
+    },
+    {
+      "id": 12,
+      "name": "Bleu de Chanel Eau de Parfum",
+      "brand": "Chanel",
+      "price": {
+        "amount": 150,
+        "currency": "USD"
+      },
+      "availability": "In Stock",
+      "image": "https://images.unsplash.com/photo-1757313251136-a0109d00f791?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDI1fHx8ZW58MHx8fHx8&auto=format&fit=crop&q=60&w=500",
+      "attributes": {
+        "gender": "Male",
+        "concentration": "Eau de Parfum",
+        "main_accords": ["Citrus", "Aromatic", "Woody", "Amber"],
+        "volume_ml": 100
+      }
+    },
+    {
+      "id": 13,
+      "name": "Cloud Eau de Parfum",
+      "brand": "Ariana Grande",
+      "price": {
+        "amount": 65,
+        "currency": "USD"
+      },
+      "availability": "High Stock",
+      "image": "https://images.unsplash.com/photo-1547887537-6158d64c35b3?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDIzfHx8ZW58MHx8fHx8&auto=format&fit=crop&q=60&w=500",
+      "attributes": {
+        "gender": "Female",
+        "concentration": "Eau de Parfum",
+        "main_accords": ["Sweet", "Vanilla", "Whipped Cream", "Coconut"],
+        "volume_ml": 100
+      }
+    },
+    {
+      "id": 14,
+      "name": "Tobacco Vanille Eau de Parfum",
+      "brand": "Tom Ford",
+      "price": {
+        "amount": 280,
+        "currency": "USD"
+      },
+      "availability": "Low Stock",
+      "image": "https://images.unsplash.com/photo-1640975972263-1f73398e943b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=764",
+      "attributes": {
+        "gender": "Unisex",
+        "concentration": "Eau de Parfum",
+        "main_accords": ["Tobacco", "Vanilla", "Sweet", "Warm Spicy"],
+        "volume_ml": 50
+      }
+    },
+    {
+      "id": 15,
+      "name": "Light Blue Eau de Toilette",
+      "brand": "Dolce & Gabbana",
+      "price": {
+        "amount": 105,
+        "currency": "USD"
+      },
+      "availability": "In Stock",
+      "image": "https://images.unsplash.com/photo-1712995517346-ece1efd72064?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDd8fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=500",
+      "attributes": {
+        "gender": "Female",
+        "concentration": "Eau de Toilette",
+        "main_accords": ["Citrus", "Fresh", "Woody", "Aromatic"],
+        "volume_ml": 100
+      }
+    },
+    {
+      "id": 16,
+      "name": "Eros Eau de Parfum",
+      "brand": "Versace",
+      "price": {
+        "amount": 95,
+        "currency": "USD"
+      },
+      "availability": "In Stock",
+      "image": "https://images.unsplash.com/photo-1723391962166-6d9bb8a3d3e7?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=764",
+      "attributes": {
+        "gender": "Male",
+        "concentration": "Eau de Parfum",
+        "main_accords": ["Vanilla", "Aromatic", "Green", "Mint"],
+        "volume_ml": 100
+      }
+    },
+    {
+      "id": 17,
+      "name": "La Vie Est Belle Eau de Parfum",
+      "brand": "Lancôme",
+      "price": {
+        "amount": 142,
+        "currency": "USD"
+      },
+      "availability": "In Stock",
+      "image": "https://images.unsplash.com/photo-1676902005584-54c949f934a9?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8ODR8fHBlcmZ1bWV8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500",
+      "attributes": {
+        "gender": "Female",
+        "concentration": "Eau de Parfum",
+        "main_accords": ["Sweet", "Vanilla", "Fruity", "Patchouli"],
+        "volume_ml": 75
+      }
+    },
+    {
+      "id": 18,
+      "name": "Santal 33 Eau de Parfum",
+      "brand": "Le Labo",
+      "price": {
+        "amount": 220,
+        "currency": "USD"
+      },
+      "availability": "In Stock",
+      "image": "https://images.unsplash.com/photo-1697916875698-72be7e7c2d5e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mzc2fHxwZXJmdW1lfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=500",
+      "attributes": {
+        "gender": "Unisex",
+        "concentration": "Eau de Parfum",
+        "main_accords": ["Sandalwood", "Leather", "Woody", "Cardamom"],
+        "volume_ml": 60
+      }
+    },
+    {
+      "id": 19,
+      "name": "Cloud Intense Eau de Parfum",
+      "brand": "Ariana Grande",
+      "price": {
+        "amount": 78,
+        "currency": "USD"
+      },
+      "availability": "New Arrival",
+      "image": "https://images.unsplash.com/photo-1611146264101-358a3b387eee?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDF8fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=500",
+      "attributes": {
+        "gender": "Female",
+        "concentration": "Eau de Parfum",
+        "main_accords": ["Musky", "Vanilla", "Sweet", "Creamy"],
+        "volume_ml": 100
+      }
+    },
+    {
+      "id": 20,
+      "name": "Oud Wood Eau de Parfum",
+      "brand": "Tom Ford",
+      "price": {
+        "amount": 290,
+        "currency": "USD"
+      },
+      "availability": "In Stock",
+      "image": "https://images.unsplash.com/photo-1588436979710-b0c9352ed630?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1074",
+      "attributes": {
+        "gender": "Unisex",
+        "concentration": "Eau de Parfum",
+        "main_accords": ["Oud", "Woody", "Warm Spicy", "Aromatic"],
+        "volume_ml": 50
+      }
+    }
+  ]
+}
